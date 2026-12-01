@@ -5,7 +5,7 @@ This case study analyses Fitbit activity data from 35 users to find usage patter
 
 ![Power BI dashboard](images/dashboard_powerbi_preview.png)
 
-**Tools:** SQL (SQLite) · Power BI (DAX, Power Query) · Tableau Public · PowerPoint
+**Tools:** SQL (SQLite) · Power BI (Power Query) · Tableau Public · PowerPoint
 
 ## Key insights
 
